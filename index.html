@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cyber Arena | Futuristic Gaming</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;600;700;800&family=Rajdhani:wght@400;500;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="cursor"></div>
+    <canvas id="three-bg" aria-hidden="true"></canvas>
+
+    <header class="site-header">
+      <div class="logo">Cyber Arena</div>
+      <nav>
+        <a href="#games">Games</a>
+        <a href="#team">Team</a>
+        <a href="#videos">Videos</a>
+        <a href="#join">Join</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" id="hero">
+        <div class="grid-overlay"></div>
+        <div class="hero-content">
+          <p class="eyebrow">Next-Gen Esports Platform</p>
+          <h1>Enter The Future of Gaming</h1>
+          <p>
+            Dominate in a cinematic cyber universe where pro-level tournaments,
+            elite squads, and immersive gameplay collide.
+          </p>
+          <button class="cta-btn">Start Playing</button>
+        </div>
+      </section>
+
+      <section class="section" id="games">
+        <div class="section-title-wrap">
+          <p class="eyebrow">Featured Battles</p>
+          <h2>Games</h2>
+        </div>
+        <div class="cards games-grid">
+          <article class="card tilt-card">
+            <h3>Neon Strike</h3>
+            <p>5v5 tactical shooter with realtime dynamic maps.</p>
+          </article>
+          <article class="card tilt-card">
+            <h3>Quantum Drift</h3>
+            <p>High-speed anti-gravity racing with ranked leagues.</p>
+          </article>
+          <article class="card tilt-card">
+            <h3>Shadow Nexus</h3>
+            <p>Stealth MOBA where every ability bends perception.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="team">
+        <div class="section-title-wrap">
+          <p class="eyebrow">Champions</p>
+          <h2>Team</h2>
+        </div>
+        <div class="cards team-grid">
+          <article class="card player-card">
+            <h3>Nyx // Captain</h3>
+            <p>Strategic IGL with flawless clutch execution.</p>
+          </article>
+          <article class="card player-card">
+            <h3>Volt // Entry</h3>
+            <p>First-in fragger known for impossible opening picks.</p>
+          </article>
+          <article class="card player-card">
+            <h3>Echo // Support</h3>
+            <p>Utility mastermind controlling the tempo of every round.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section" id="videos">
+        <div class="section-title-wrap">
+          <p class="eyebrow">Live Highlights</p>
+          <h2>Videos</h2>
+        </div>
+        <div class="video-grid">
+          <div class="video-card">
+            <iframe
+              src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+              title="Gameplay preview one"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe>
+          </div>
+          <div class="video-card">
+            <iframe
+              src="https://www.youtube.com/embed/aqz-KE-bpKQ"
+              title="Gameplay preview two"
+              loading="lazy"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen
+            ></iframe>
+          </div>
+        </div>
+      </section>
+
+      <section class="section join" id="join">
+        <h2>Ready to Rewrite the Leaderboards?</h2>
+        <button class="cta-btn pulse">Join Now</button>
+      </section>
+    </main>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r164/three.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
